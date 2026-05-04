@@ -14,7 +14,6 @@
 }
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased;color:var(--text);background:#fff;min-height:100vh}
 .shell{max-width:640px;margin:0 auto;padding:2rem 1.5rem 4rem}
-
 .nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:2.5rem}
 .nav-steps{display:flex;align-items:center;gap:6px;justify-content:center;margin-bottom:4px}
 .nav-step-name{font-size:12px;color:var(--text-hint);text-align:center}
@@ -25,11 +24,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
 .nav-back{font-size:14px;color:var(--text-sec);cursor:pointer;padding:6px 0;background:none;border:none;font-family:inherit}
 .nav-back:hover{color:var(--text)}
 .screen{display:none}.screen.active{display:block}
-
 .hero{margin-bottom:2rem}
 .hero h1{font-size:32px;font-weight:500;color:var(--text);letter-spacing:-0.5px;line-height:1.2;margin-bottom:8px}
 .hero p{font-size:16px;color:var(--text-sec);line-height:1.6}
-
 .field-label{font-size:13px;font-weight:500;color:var(--text-sec);margin-bottom:8px;display:block}
 .field-group{margin-bottom:1.5rem;position:relative}
 .big-input{width:100%;padding:16px 18px;font-size:17px;border:1.5px solid var(--grey-border);border-radius:var(--radius-sm);background:#fff;color:var(--text);outline:none;transition:border-color .15s;font-family:inherit}
@@ -38,35 +35,22 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
 .big-input:disabled{background:var(--grey-bg);color:var(--text-sec)}
 .hint{font-size:13px;color:var(--text-hint);margin-top:6px}
 .hint.error{color:var(--red)}
-
 .seg{display:flex;border:1.5px solid var(--grey-border);border-radius:var(--radius-sm);overflow:hidden;margin-bottom:2rem}
 .seg-btn{flex:1;padding:14px;font-size:15px;cursor:pointer;background:#fff;color:var(--text-sec);border:none;border-right:1px solid var(--grey-border);transition:all .15s;font-family:inherit}
 .seg-btn:last-child{border-right:none}
 .seg-btn.on{background:var(--text);color:#fff;font-weight:500}
-
 .cta{width:100%;padding:18px;font-size:17px;font-weight:500;background:var(--red);color:#fff;border:none;border-radius:var(--radius-sm);cursor:pointer;letter-spacing:-0.1px;transition:background .15s;font-family:inherit}
 .cta:hover{background:var(--red-dark)}
 .cta-ghost{width:100%;padding:16px;font-size:16px;background:none;color:var(--text-sec);border:1.5px solid var(--grey-border);border-radius:var(--radius-sm);cursor:pointer;margin-top:10px;transition:all .15s;font-family:inherit}
 .cta-ghost:hover{border-color:#aaa;color:var(--text)}
-
-/* TRYGGHET-NOT */
-.trust-note{text-align:center;font-size:13px;color:var(--text-hint);margin-top:10px;display:flex;align-items:center;justify-content:center;gap:5px}
-.trust-note::before{content:'🔒';font-size:12px}
-
-/* CONFIG BAR */
-.config-bar{display:flex;gap:12px;margin-bottom:1.5rem;background:var(--grey-bg);border:1px solid var(--grey-mid);border-radius:var(--radius-sm);padding:14px 16px;align-items:flex-start}
-.config-left,.config-right{flex:1}
-.config-note{font-size:11px;font-weight:500;color:var(--text-hint);text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:6px}
-.kwh-edit-row{display:flex;align-items:baseline;gap:5px}
-.kwh-edit-input{font-size:20px;font-weight:500;color:var(--text);border:none;border-bottom:1.5px solid var(--grey-border);outline:none;background:transparent;width:72px;text-align:left;font-family:inherit;padding:2px 0}
-.kwh-edit-input:focus{border-bottom-color:var(--red)}
-.kwh-edit-unit{font-size:13px;color:var(--text-hint)}
-.energi-seg{display:flex;border:1.5px solid var(--grey-border);border-radius:8px;overflow:hidden}
-.energi-btn{flex:1;padding:7px 8px;font-size:13px;font-weight:500;cursor:pointer;background:#fff;color:var(--text-sec);border:none;border-right:1px solid var(--grey-border);transition:all .15s;font-family:inherit}
+.config-bar{display:flex;flex-direction:column;gap:8px;margin-bottom:1.25rem}
+.config-group{display:flex;align-items:center;gap:10px;background:var(--grey-bg);border:1px solid var(--grey-mid);border-radius:var(--radius-sm);padding:8px 12px}
+.config-note{font-size:10px;font-weight:500;color:var(--text-hint);text-transform:uppercase;letter-spacing:.06em;white-space:nowrap;flex-shrink:0;min-width:72px}
+.energi-seg{display:flex;border:1.5px solid var(--grey-border);border-radius:8px;overflow:hidden;flex:1}
+.energi-btn{flex:1;padding:6px 8px;font-size:12px;font-weight:500;cursor:pointer;background:#fff;color:var(--text-sec);border:none;border-right:1px solid var(--grey-border);transition:all .15s;font-family:inherit;text-align:center;line-height:1.3;white-space:nowrap}
 .energi-btn:last-child{border-right:none}
 .energi-btn.on{background:var(--text);color:#fff}
-
-/* PRODUCT LIST */
+.energi-btn small{display:block;font-size:10px;font-weight:400;opacity:.7;margin-top:1px}
 .plist{display:flex;flex-direction:column;gap:10px;margin-bottom:1rem}
 .card-outer{position:relative}
 .card-outer.has-badge{margin-top:16px}
@@ -98,33 +82,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
 .acc-body h4{font-size:13px;font-weight:500;color:var(--text);margin:10px 0 3px}
 .acc-body h4:first-child{margin-top:0}
 .acc-body a{color:var(--red)}
-
-/* VERTICAL CARD GRID */
-.vlist{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:1.5rem}
-.vcard-outer{position:relative;padding-top:16px}
-.vbadge{position:absolute;top:2px;left:50%;transform:translateX(-50%);background:#FBBF24;color:#78350F;font-size:10px;font-weight:500;padding:3px 10px;border-radius:20px;white-space:nowrap;z-index:2;text-align:center}
-.vcard{background:var(--grey-bg);border:1px solid var(--grey-mid);border-radius:14px;padding:18px 14px 14px;display:flex;flex-direction:column;align-items:center;text-align:center;transition:all .2s;height:100%}
-.vcard:hover{border-color:#C0C0C0;box-shadow:0 4px 16px rgba(0,0,0,.08);transform:translateY(-2px)}
-.vcard.sel{border:2px solid var(--red);background:#FBF7F7}
-.vcard-name{font-size:14px;font-weight:500;color:var(--text);margin-bottom:2px}
-.vcard-tag{font-size:11px;color:var(--text-hint);margin-bottom:12px;line-height:1.3}
-.vcard-price{font-size:28px;font-weight:500;color:var(--red);letter-spacing:-1px;line-height:1;margin-bottom:2px}
-.vcard-price span{display:block;font-size:11px;font-weight:400;color:var(--text-hint);letter-spacing:0;margin-top:2px}
-.vcard-ore{font-size:10px;color:var(--text-hint);margin-bottom:12px;display:flex;align-items:center;justify-content:center;gap:4px}
-.vcard-features{width:100%;margin-bottom:14px;display:flex;flex-direction:column;gap:4px;border-top:1px solid var(--grey-mid);padding-top:10px}
-.vfeature{font-size:11px;color:var(--text-sec);padding:2px 0}
-.vcta{width:100%;padding:11px 6px;background:var(--red);color:#fff;border:none;border-radius:40px;font-size:13px;font-weight:500;cursor:pointer;font-family:inherit;transition:background .15s;margin-bottom:8px;margin-top:auto}
-.vcta:hover{background:var(--red-dark)}
-.vreadmore{background:none;border:none;font-size:11px;color:var(--text-hint);cursor:pointer;font-family:inherit;display:flex;align-items:center;gap:3px;margin:0 auto}
-.vreadmore:hover{color:var(--text-sec)}
-.vacc{display:none;margin-top:10px;padding-top:10px;border-top:1px solid var(--grey-mid);font-size:11px;color:var(--text-sec);line-height:1.5;text-align:left}
-.vacc.open{display:block}
-.vacc a{color:var(--red)}
-
-.change-product-bar{text-align:center;margin-bottom:2rem}
-.change-product-bar a{font-size:14px;color:var(--red);cursor:pointer;text-decoration:underline}
-
-/* CHOICE CARDS */
 .choice-cards{display:flex;flex-direction:column;gap:10px;margin-bottom:1.5rem}
 .choice{background:#fff;border:1.5px solid var(--grey-border);border-radius:var(--radius);padding:20px;cursor:pointer;transition:all .15s}
 .choice:hover{border-color:#bbb}
@@ -137,14 +94,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
 .self-fields{margin-top:1.5rem}
 .info-note{background:var(--grey-bg);border-radius:var(--radius-sm);padding:14px 16px;font-size:13px;color:var(--text-sec);line-height:1.5;margin-top:8px}
 .info-note a{color:var(--red)}
-.delivery-note{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:var(--radius-sm);padding:12px 14px;font-size:13px;color:#1E3A8A;line-height:1.5;margin-bottom:1.5rem}
 .solar-wrap{margin-top:1.5rem;display:none}
 .solar-wrap.show{display:block}
 .check-row{display:flex;align-items:flex-start;gap:10px;margin-bottom:1rem}
 .check-row input[type=checkbox]{accent-color:var(--red);width:18px;height:18px;margin-top:1px;flex-shrink:0;cursor:pointer}
 .check-row label{font-size:15px;color:var(--text);line-height:1.4;cursor:pointer}
-
-/* PNR */
 .pnr-row{display:flex;gap:10px;align-items:flex-start}
 .fetch-btn{padding:16px 20px;background:var(--red);color:#fff;border:none;border-radius:var(--radius-sm);font-size:15px;font-weight:500;cursor:pointer;font-family:inherit;white-space:nowrap;transition:background .15s;opacity:.4;pointer-events:none;flex-shrink:0}
 .fetch-btn.ready{opacity:1;pointer-events:auto}
@@ -162,8 +116,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
 .result-rw .val.masked{font-style:italic;font-weight:400;color:var(--text-sec)}
 .spinner{display:inline-block;width:14px;height:14px;border:2px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;vertical-align:middle;margin-right:6px}
 @keyframes spin{to{transform:rotate(360deg)}}
-
-/* SUMMARY */
 .sum-section{background:var(--grey-bg);border:1px solid var(--grey-mid);border-radius:var(--radius);padding:20px;margin-bottom:10px}
 .sum-title{font-size:12px;font-weight:500;color:var(--text-hint);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px}
 .sum-row{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--grey-mid);font-size:15px}
@@ -181,8 +133,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
 .bankid-btn{width:100%;padding:18px;background:#193E8F;color:#fff;border:none;border-radius:var(--radius-sm);font-size:17px;font-weight:500;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:10px;font-family:inherit}
 .bankid-btn:hover{background:#122E6B}
 .bid-logo{width:24px;height:24px;background:#fff;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#193E8F;flex-shrink:0}
-
-/* SUCCESS */
 .success{text-align:center;padding:3rem 0}
 .success-icon{width:72px;height:72px;background:#ECFDF5;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem}
 .success-icon svg{width:32px;height:32px;stroke:#059669;stroke-width:2;fill:none}
@@ -192,7 +142,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
 </head>
 <body>
 <div class="shell">
-
   <div class="nav" id="topNav">
     <button class="nav-back" id="backBtn" style="visibility:hidden" onclick="goBack()">&#8592; Tillbaka</button>
     <div style="text-align:center">
@@ -209,7 +158,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
     <span class="nav-label" id="stepLbl">1 av 6</span>
   </div>
 
-  <!-- S1: POSTNUMMER -->
   <div class="screen active" id="s1">
     <div class="hero">
       <h1>Ange ditt postnummer</h1>
@@ -223,22 +171,21 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
     <button class="cta" id="zipCta" style="opacity:.4;pointer-events:none" onclick="goTo(2)">Visa elavtal</button>
   </div>
 
-  <!-- S2: PRODUKTVAL -->
   <div class="screen" id="s2">
     <div class="hero">
       <h1>Välj ditt elavtal</h1>
       <p id="zoneLabel">Priser för elområde SE 3.</p>
     </div>
-
     <div class="config-bar">
-      <div class="config-left">
-        <span class="config-note">Priset baseras på</span>
-        <div class="kwh-edit-row">
-          <input class="kwh-edit-input" id="kwhEdit" value="5 000" oninput="onKwhEdit(this.value)" />
-          <span class="kwh-edit-unit">kWh/år</span>
+      <div class="config-group">
+        <span class="config-note">Förbrukning</span>
+        <div class="energi-seg">
+          <button class="energi-btn" id="f-lagenhet" onclick="pickForbruk('lagenhet')">Lägenhet<small>ca 2 500 kWh</small></button>
+          <button class="energi-btn on" id="f-villa" onclick="pickForbruk('villa')">Villa<small>ca 5 000 kWh</small></button>
+          <button class="energi-btn" id="f-villaEl" onclick="pickForbruk('villaEl')">Villa m. elvärme<small>ca 25 000 kWh</small></button>
         </div>
       </div>
-      <div class="config-right">
+      <div class="config-group">
         <span class="config-note">Energikälla</span>
         <div class="energi-seg">
           <button class="energi-btn on" id="e-fornybart" onclick="pickEnergi('fornybart')">Förnybart</button>
@@ -246,7 +193,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
         </div>
       </div>
     </div>
-
     <div class="plist">
       <div class="card-outer has-badge">
         <div class="pill-badge">EL:IN på köpet</div>
@@ -280,7 +226,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
           </div>
         </div>
       </div>
-
       <div class="card-outer">
         <div class="pcard">
           <div class="pcard-main">
@@ -309,7 +254,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
           </div>
         </div>
       </div>
-
       <div class="card-outer">
         <div class="pcard">
           <div class="pcard-main">
@@ -338,7 +282,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
           </div>
         </div>
       </div>
-
       <div class="card-outer">
         <div class="pcard">
           <div class="pcard-main">
@@ -367,7 +310,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
           </div>
         </div>
       </div>
-
       <div class="card-outer">
         <div class="pcard">
           <div class="pcard-main">
@@ -399,7 +341,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
     </div>
   </div>
 
-  <!-- S3: PERSONNUMMER -->
   <div class="screen" id="s3">
     <div class="hero">
       <h1>Bekräfta din leveransadress</h1>
@@ -450,7 +391,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
     </div>
   </div>
 
-  <!-- S4: ANLÄGGNING -->
   <div class="screen" id="s4">
     <div class="hero">
       <h1>Anläggningsuppgifter</h1>
@@ -494,7 +434,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
     <button class="cta" onclick="goTo(5)">Fortsätt</button>
   </div>
 
-  <!-- S5: KONTAKTUPPGIFTER -->
   <div class="screen" id="s5">
     <div class="hero">
       <h1>Dina kontaktuppgifter</h1>
@@ -513,7 +452,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
     <button class="cta" onclick="goTo(6)">Fortsätt</button>
   </div>
 
-  <!-- S6: SUMMERING -->
   <div class="screen" id="s6">
     <div class="hero">
       <h1>Granska och signera</h1>
@@ -543,6 +481,10 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
       <div class="sum-row"><span class="lbl">E-post</span><span class="val">anders@email.se</span></div>
       <div class="sum-row"><span class="lbl">Mobil</span><span class="val">07X XXX XX XX</span></div>
     </div>
+    <div class="check-row" id="dynCheckRow" style="display:none;margin-bottom:1rem">
+      <input type="checkbox" id="dynRiskCheck" />
+      <label for="dynRiskCheck" class="legal-text">Jag har förstått möjligheter och risker med dynamiskt pris.</label>
+    </div>
     <div class="check-row" style="margin-bottom:1.5rem">
       <input type="checkbox" id="terms" />
       <label for="terms" class="legal-text">Jag godkänner <a href="#">avtalsvillkoren</a> och <a href="#">integritetspolicyn</a>, och ger Varberg Energi fullmakt att genomföra leverantörsbytet.</label>
@@ -552,7 +494,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
     </button>
   </div>
 
-  <!-- S7: TACK -->
   <div class="screen" id="s7">
     <div class="success">
       <div class="success-icon">
@@ -564,7 +505,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
     </div>
   </div>
 
-  <!-- INFO MODAL -->
   <div id="infoOverlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:100;padding:1.5rem;overflow-y:auto" onclick="closeInfo(event)">
     <div id="infoModal" style="background:#fff;border-radius:16px;max-width:560px;margin:2rem auto;overflow:hidden">
       <div style="display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #EBEBEB">
@@ -577,225 +517,33 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-
       </div>
     </div>
   </div>
-
 </div>
 <script>
-var hist = [];
-var curKwh = 5000;
-var curEnergi = 'fornybart';
-var curZone = 'SE3';
-var selProductKey = 'dyn';
-var selProductName = 'Dynamiskt elavtal';
-
-var zones = {
-  SE1: { name: 'SE 1', region: 'Luleå', mult: 0.72 },
-  SE2: { name: 'SE 2', region: 'Sundsvall', mult: 0.85 },
-  SE3: { name: 'SE 3', region: 'Stockholm / Göteborg', mult: 1.00 },
-  SE4: { name: 'SE 4', region: 'Malmö', mult: 1.08 }
-};
-
-function getZone(zip) {
-  var n = parseInt(zip);
-  if (n < 30000) return zones.SE1;
-  if (n < 60000) return zones.SE2;
-  if (n < 80000) return zones.SE3;
-  return zones.SE4;
-}
-
-var priceData = {
-  dyn:   { fornybart: [40.74, 30.50], fossilfritt: [38.20, 30.50] },
-  ror:   { fornybart: [43.40, 30.50], fossilfritt: [41.00, 30.50] },
-  trend: { fornybart: [60.43, 35.00], fossilfritt: [58.00, 35.00] },
-  fast1: { fornybart: [99.76, 0],     fossilfritt: [97.50, 0]     },
-  fast3: { fornybart: [95.52, 0],     fossilfritt: [93.20, 0]     }
-};
-
-var infoData = {
-  dyn:   { name: 'Dynamiskt elavtal',  type: 'Rörligt timpris',      bind: 'Ingen bindningstid', varsel: '1 månad' },
-  ror:   { name: 'Rörligt elavtal',    type: 'Rörligt månadssnitt',  bind: 'Ingen bindningstid', varsel: '1 månad' },
-  trend: { name: 'Trend elavtal',      type: 'Förvaltning',          bind: 'Ingen bindningstid', varsel: '1 månad' },
-  fast1: { name: 'Fast elavtal 1 år',  type: 'Fast pris',            bind: '1 år',               varsel: 'Ej möjlig i förtid' },
-  fast3: { name: 'Fast elavtal 3 år',  type: 'Fast pris',            bind: '3 år',               varsel: 'Ej möjlig i förtid' }
-};
-
-function goTo(n) {
-  var cur = document.querySelector('.screen.active');
-  if (cur) { hist.push(cur.id); cur.classList.remove('active'); }
-  document.getElementById('s'+n).classList.add('active');
-  updateNav(n);
-  window.scrollTo({top:0, behavior:'smooth'});
-}
-
-function goBack() {
-  if (!hist.length) return;
-  document.querySelector('.screen.active').classList.remove('active');
-  var prev = hist.pop();
-  document.getElementById(prev).classList.add('active');
-  updateNav(parseInt(prev.replace('s','')));
-  window.scrollTo({top:0, behavior:'smooth'});
-}
-
-var stepNames = ['','Ditt område','Välj avtal','Din adress','Anläggning','Kontakt','Granska'];
-
-function updateNav(n) {
-  for (var i=1; i<=6; i++) {
-    var d = document.getElementById('d'+i);
-    if (!d) continue;
-    d.className = 'nav-dot' + (i<n ? ' done' : i===n ? ' active' : '');
-  }
-  document.getElementById('stepLbl').textContent = n<=6 ? n+' av 6' : '';
-  document.getElementById('stepName').textContent = stepNames[n] || '';
-  document.getElementById('backBtn').style.visibility = (n>1 && n<=6) ? 'visible' : 'hidden';
-  document.getElementById('topNav').style.display = n===7 ? 'none' : 'flex';
-}
-
-function handleZip(v) {
-  var clean = v.replace(/\D/g,'');
-  var btn = document.getElementById('zipCta');
-  var hint = document.getElementById('zipHint');
-  if (clean.length === 5) {
-    btn.style.opacity = '1';
-    btn.style.pointerEvents = 'auto';
-    hint.style.display = 'block';
-    hint.className = 'hint';
-    var zone = getZone(clean);
-    hint.textContent = 'Elområde ' + zone.name + ' – ' + zone.region;
-    curZone = zone.id;
-    updatePrices();
-  } else {
-    btn.style.opacity = '.4';
-    btn.style.pointerEvents = 'none';
-    hint.style.display = 'none';
-  }
-}
-
-function onKwhEdit(v) {
-  var raw = parseInt(v.replace(/\s/g,'')) || 0;
-  curKwh = raw;
-  updatePrices();
-}
-
-function pickEnergi(v) {
-  curEnergi = v;
-  document.getElementById('e-fornybart').className = 'energi-btn' + (v==='fornybart' ? ' on' : '');
-  document.getElementById('e-fossilfritt').className = 'energi-btn' + (v==='fossilfritt' ? ' on' : '');
-  updatePrices();
-}
-
-function updatePrices() {
-  var mult = zones[curZone] ? zones[curZone].mult : 1.00;
-  var zoneName = zones[curZone] ? zones[curZone].name : 'SE 3';
-  var zoneEl = document.getElementById('zoneLabel');
-  if (zoneEl) zoneEl.textContent = 'Priser för elområde ' + zoneName + '.';
-  Object.keys(priceData).forEach(function(key) {
-    var arr = priceData[key][curEnergi];
-    var r = arr[0] * mult, f = arr[1];
-    var m = Math.round(r * curKwh / 100 / 12 + f);
-    var el = document.getElementById('pr-'+key);
-    if (el) el.innerHTML = m.toLocaleString('sv-SE') + ' <em>kr/mån</em>';
-    var oreEl = document.getElementById('ore-'+key);
-    if (oreEl) oreEl.textContent = r.toFixed(2).replace('.',',') + ' öre/kWh';
-  });
-}
-
-function pickProduct(name, key) {
-  selProductKey = key;
-  selProductName = name;
-  var mult = zones[curZone] ? zones[curZone].mult : 1.00;
-  var zoneName = zones[curZone] ? zones[curZone].name : 'SE 3';
-  var arr = priceData[key][curEnergi];
-  var r = arr[0] * mult, f = arr[1];
-  var m = Math.round(r * curKwh / 100 / 12 + f);
-  document.getElementById('sumProd').textContent = name;
-  document.getElementById('sumPrice').innerHTML = m.toLocaleString('sv-SE') + ' <em>kr/mån</em>';
-  document.getElementById('sumOre').textContent = r.toFixed(2).replace('.',',') + ' öre/kWh';
-  document.getElementById('sumEnergi').textContent = curEnergi === 'fornybart' ? 'Förnybart' : 'Fossilfritt';
-  document.getElementById('sumBasis').textContent = 'Baserat på ' + curKwh.toLocaleString('sv-SE') + ' kWh/år, elområde ' + zoneName + '.';
-  goTo(3);
-}
-
-function showInfo(key) {
-  var d = infoData[key];
-  var arr = priceData[key][curEnergi];
-  var r = arr[0], f = arr[1];
-  var monthly = Math.round(r * curKwh / 100 / 12 + f);
-  var yearly = Math.round(r * curKwh / 100 + f * 12);
-  document.getElementById('infoTitle').textContent = d.name + ' – jämförelsetabell';
-  document.getElementById('infoTableWrap').innerHTML =
-    '<table style="width:100%;border-collapse:collapse;font-size:13px">' +
-    '<thead><tr style="background:#F7F7F7">' +
-    '<th style="text-align:left;padding:9px 12px;font-weight:500;color:#6B6B6B;border-bottom:1px solid #EBEBEB">Uppgift</th>' +
-    '<th style="text-align:right;padding:9px 12px;font-weight:500;color:#6B6B6B;border-bottom:1px solid #EBEBEB">Värde</th>' +
-    '</tr></thead><tbody>' +
-    trow('Avtalstyp', d.type) +
-    trow('Bindningstid', d.bind) +
-    trow('Uppsägningstid', d.varsel) +
-    trow('Energikälla', curEnergi==='fornybart' ? 'Förnybart (vind, vatten, sol)' : 'Fossilfritt') +
-    trow('Rörlig avgift', r.toFixed(2).replace('.',',') + ' öre/kWh') +
-    (f > 0 ? trow('Fast månadsavgift', f.toFixed(2).replace('.',',') + ' kr/mån') : '') +
-    trow('Beräknat månadspris*', monthly.toLocaleString('sv-SE') + ' kr/mån') +
-    trow('Beräknat årspris*', yearly.toLocaleString('sv-SE') + ' kr/år') +
-    '</tbody></table>' +
-    '<p style="font-size:11px;color:#A0A0A0;margin-top:12px;line-height:1.5">* Beräknat utifrån ' + curKwh.toLocaleString('sv-SE') + ' kWh/år för elområde SE 3. Elnätsavgifter ingår inte.</p>';
-  document.getElementById('infoOverlay').style.display = 'block';
-  document.body.style.overflow = 'hidden';
-}
-
-function trow(label, value) {
-  return '<tr style="border-bottom:1px solid #EBEBEB"><td style="padding:9px 12px;color:#6B6B6B">' + label + '</td><td style="padding:9px 12px;text-align:right;font-weight:500;color:#1A1A1A">' + value + '</td></tr>';
-}
-
-function closeInfo(e) {
-  if (!e || e.target === document.getElementById('infoOverlay')) {
-    document.getElementById('infoOverlay').style.display = 'none';
-    document.body.style.overflow = '';
-  }
-}
-
-function toggleAcc(id, btn) {
-  var b = document.getElementById(id);
-  var open = b.classList.toggle('open');
-  btn.querySelector('span').textContent = open ? '–' : '+';
-}
-
-function pickChoice(v) {
-  document.getElementById('ch-fullmakt').className = 'choice' + (v==='fullmakt' ? ' sel' : '');
-  document.getElementById('ch-self').className = 'choice' + (v==='self' ? ' sel' : '');
-  document.getElementById('selfFields').style.display = v==='self' ? 'block' : 'none';
-}
-
-function handlePnr(v) {
-  document.getElementById('fetchBtn').classList.toggle('ready', v.replace(/\D/g,'').length >= 10);
-}
-
-function fetchAddress() {
-  var btn = document.getElementById('fetchBtn');
-  var inp = document.getElementById('pnrInput');
-  btn.innerHTML = '<span class="spinner"></span>Hämtar...';
-  btn.classList.add('loading');
-  inp.disabled = true;
-  setTimeout(function() {
-    btn.innerHTML = 'Hämta adress';
-    btn.classList.remove('loading');
-    document.getElementById('resultCard').classList.add('show');
-    document.getElementById('addrGroup').style.display = 'block';
-  }, 1200);
-}
-
-function resetPnr() {
-  document.getElementById('pnrInput').value = '';
-  document.getElementById('pnrInput').disabled = false;
-  document.getElementById('fetchBtn').classList.remove('ready','loading');
-  document.getElementById('fetchBtn').innerHTML = 'Hämta adress';
-  document.getElementById('resultCard').classList.remove('show');
-  document.getElementById('addrGroup').style.display = 'none';
-}
-
-function pickDeliveryAddr(v) {
-  document.getElementById('addr-ja').className = 'seg-btn' + (v==='ja' ? ' on' : '');
-  document.getElementById('addr-nej').className = 'seg-btn' + (v==='nej' ? ' on' : '');
-  document.getElementById('otherAddrWrap').style.display = v==='nej' ? 'block' : 'none';
-}
+var hist=[],curKwh=5000,curEnergi='fornybart',curZone='SE3',selProductKey='dyn',selProductName='Dynamiskt elavtal';
+var zones={SE1:{name:'SE 1',region:'Luleå',mult:0.72},SE2:{name:'SE 2',region:'Sundsvall',mult:0.85},SE3:{name:'SE 3',region:'Stockholm / Göteborg',mult:1.00},SE4:{name:'SE 4',region:'Malmö',mult:1.08}};
+function getZone(zip){var n=parseInt(zip);if(n<30000)return zones.SE1;if(n<60000)return zones.SE2;if(n<80000)return zones.SE3;return zones.SE4;}
+var priceData={dyn:{fornybart:[40.74,30.50],fossilfritt:[38.20,30.50]},ror:{fornybart:[43.40,30.50],fossilfritt:[41.00,30.50]},trend:{fornybart:[60.43,35.00],fossilfritt:[58.00,35.00]},fast1:{fornybart:[99.76,0],fossilfritt:[97.50,0]},fast3:{fornybart:[95.52,0],fossilfritt:[93.20,0]}};
+var infoData={dyn:{name:'Dynamiskt elavtal',type:'Rörligt timpris',bind:'Ingen bindningstid',varsel:'1 månad'},ror:{name:'Rörligt elavtal',type:'Rörligt månadssnitt',bind:'Ingen bindningstid',varsel:'1 månad'},trend:{name:'Trend elavtal',type:'Förvaltning',bind:'Ingen bindningstid',varsel:'1 månad'},fast1:{name:'Fast elavtal 1 år',type:'Fast pris',bind:'1 år',varsel:'Ej möjlig i förtid'},fast3:{name:'Fast elavtal 3 år',type:'Fast pris',bind:'3 år',varsel:'Ej möjlig i förtid'}};
+var stepNames=['','Ditt område','Välj avtal','Din adress','Anläggning','Kontakt','Granska'];
+var forbrukMap={lagenhet:2500,villa:5000,villaEl:25000};
+function goTo(n){var cur=document.querySelector('.screen.active');if(cur){hist.push(cur.id);cur.classList.remove('active');}document.getElementById('s'+n).classList.add('active');updateNav(n);window.scrollTo({top:0,behavior:'smooth'});}
+function goBack(){if(!hist.length)return;document.querySelector('.screen.active').classList.remove('active');var prev=hist.pop();document.getElementById(prev).classList.add('active');updateNav(parseInt(prev.replace('s','')));window.scrollTo({top:0,behavior:'smooth'});}
+function updateNav(n){for(var i=1;i<=6;i++){var d=document.getElementById('d'+i);if(!d)continue;d.className='nav-dot'+(i<n?' done':i===n?' active':'');}document.getElementById('stepLbl').textContent=n<=6?n+' av 6':'';document.getElementById('stepName').textContent=stepNames[n]||'';document.getElementById('backBtn').style.visibility=(n>1&&n<=6)?'visible':'hidden';document.getElementById('topNav').style.display=n===7?'none':'flex';}
+function handleZip(v){var clean=v.replace(/\D/g,'');var btn=document.getElementById('zipCta');var hint=document.getElementById('zipHint');if(clean.length===5){btn.style.opacity='1';btn.style.pointerEvents='auto';hint.style.display='block';hint.className='hint';var zone=getZone(clean);hint.textContent='Elområde '+zone.name+' – '+zone.region;curZone=zone.id;updatePrices();}else{btn.style.opacity='.4';btn.style.pointerEvents='none';hint.style.display='none';}}
+function pickForbruk(v){curKwh=forbrukMap[v];['lagenhet','villa','villaEl'].forEach(function(k){document.getElementById('f-'+k).className='energi-btn'+(k===v?' on':'');});updatePrices();}
+function pickEnergi(v){curEnergi=v;document.getElementById('e-fornybart').className='energi-btn'+(v==='fornybart'?' on':'');document.getElementById('e-fossilfritt').className='energi-btn'+(v==='fossilfritt'?' on':'');updatePrices();}
+function updatePrices(){var mult=zones[curZone]?zones[curZone].mult:1.00;var zoneName=zones[curZone]?zones[curZone].name:'SE 3';var zoneEl=document.getElementById('zoneLabel');if(zoneEl)zoneEl.textContent='Priser för elområde '+zoneName+'.';Object.keys(priceData).forEach(function(key){var arr=priceData[key][curEnergi];var r=arr[0]*mult,f=arr[1];var m=Math.round(r*curKwh/100/12+f);var el=document.getElementById('pr-'+key);if(el)el.innerHTML=m.toLocaleString('sv-SE')+' <em>kr/mån</em>';var oreEl=document.getElementById('ore-'+key);if(oreEl)oreEl.textContent=r.toFixed(2).replace('.',',')+' öre/kWh';});}
+function pickProduct(name,key){selProductKey=key;selProductName=name;var mult=zones[curZone]?zones[curZone].mult:1.00;var zoneName=zones[curZone]?zones[curZone].name:'SE 3';var arr=priceData[key][curEnergi];var r=arr[0]*mult,f=arr[1];var m=Math.round(r*curKwh/100/12+f);document.getElementById('sumProd').textContent=name;document.getElementById('sumPrice').innerHTML=m.toLocaleString('sv-SE')+' <em>kr/mån</em>';document.getElementById('sumOre').textContent=r.toFixed(2).replace('.',',')+' öre/kWh';document.getElementById('sumEnergi').textContent=curEnergi==='fornybart'?'Förnybart':'Fossilfritt';document.getElementById('sumBasis').textContent='Baserat på '+curKwh.toLocaleString('sv-SE')+' kWh/år, elområde '+zoneName+'.';document.getElementById('dynCheckRow').style.display=key==='dyn'?'flex':'none';goTo(3);}
+function showInfo(key){var d=infoData[key];var arr=priceData[key][curEnergi];var r=arr[0],f=arr[1];var monthly=Math.round(r*curKwh/100/12+f);var yearly=Math.round(r*curKwh/100+f*12);document.getElementById('infoTitle').textContent=d.name+' – jämförelsetabell';document.getElementById('infoTableWrap').innerHTML='<table style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr style="background:#F7F7F7"><th style="text-align:left;padding:9px 12px;font-weight:500;color:#6B6B6B;border-bottom:1px solid #EBEBEB">Uppgift</th><th style="text-align:right;padding:9px 12px;font-weight:500;color:#6B6B6B;border-bottom:1px solid #EBEBEB">Värde</th></tr></thead><tbody>'+trow('Avtalstyp',d.type)+trow('Bindningstid',d.bind)+trow('Uppsägningstid',d.varsel)+trow('Energikälla',curEnergi==='fornybart'?'Förnybart (vind, vatten, sol)':'Fossilfritt')+trow('Rörlig avgift',r.toFixed(2).replace('.',',')+' öre/kWh')+(f>0?trow('Fast månadsavgift',f.toFixed(2).replace('.',',')+' kr/mån'):'')+trow('Beräknat månadspris*',monthly.toLocaleString('sv-SE')+' kr/mån')+trow('Beräknat årspris*',yearly.toLocaleString('sv-SE')+' kr/år')+'</tbody></table><p style="font-size:11px;color:#A0A0A0;margin-top:12px;line-height:1.5">* Beräknat utifrån '+curKwh.toLocaleString('sv-SE')+' kWh/år för elområde SE 3. Elnätsavgifter ingår inte.</p>';document.getElementById('infoOverlay').style.display='block';document.body.style.overflow='hidden';}
+function trow(label,value){return '<tr style="border-bottom:1px solid #EBEBEB"><td style="padding:9px 12px;color:#6B6B6B">'+label+'</td><td style="padding:9px 12px;text-align:right;font-weight:500;color:#1A1A1A">'+value+'</td></tr>';}
+function closeInfo(e){if(!e||e.target===document.getElementById('infoOverlay')){document.getElementById('infoOverlay').style.display='none';document.body.style.overflow='';}}
+function toggleAcc(id,btn){var b=document.getElementById(id);var open=b.classList.toggle('open');btn.querySelector('span').textContent=open?'–':'+';}
+function pickChoice(v){document.getElementById('ch-fullmakt').className='choice'+(v==='fullmakt'?' sel':'');document.getElementById('ch-self').className='choice'+(v==='self'?' sel':'');document.getElementById('selfFields').style.display=v==='self'?'block':'none';}
+function handlePnr(v){document.getElementById('fetchBtn').classList.toggle('ready',v.replace(/\D/g,'').length>=10);}
+function fetchAddress(){var btn=document.getElementById('fetchBtn');var inp=document.getElementById('pnrInput');btn.innerHTML='<span class="spinner"></span>Hämtar...';btn.classList.add('loading');inp.disabled=true;setTimeout(function(){btn.innerHTML='Hämta adress';btn.classList.remove('loading');document.getElementById('resultCard').classList.add('show');document.getElementById('addrGroup').style.display='block';},1200);}
+function resetPnr(){document.getElementById('pnrInput').value='';document.getElementById('pnrInput').disabled=false;document.getElementById('fetchBtn').classList.remove('ready','loading');document.getElementById('fetchBtn').innerHTML='Hämta adress';document.getElementById('resultCard').classList.remove('show');document.getElementById('addrGroup').style.display='none';}
+function pickDeliveryAddr(v){document.getElementById('addr-ja').className='seg-btn'+(v==='ja'?' on':'');document.getElementById('addr-nej').className='seg-btn'+(v==='nej'?' on':'');document.getElementById('otherAddrWrap').style.display=v==='nej'?'block':'none';}
+updatePrices();
 </script>
 </body>
 </html>
